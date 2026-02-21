@@ -3,13 +3,13 @@ import { getRemoteConfig } from "firebase/remote-config";
 
 // Your Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBHRBqb-Mj95Lpt-w0dYFYtvq1HQVM0Ips",
-  authDomain: "mitf-portfolio.firebaseapp.com",
-  projectId: "mitf-portfolio",
-  storageBucket: "mitf-portfolio.firebasestorage.app",
-  messagingSenderId: "119955037179",
-  appId: "1:119955037179:web:a2c4c29b1b2e26e4c8895e",
-  measurementId: "G-5HER23LR8C"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
